@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Мухехехехех джокер</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="main">
+        <div class="container" id="box1">
+            <button id="startBtn" class="funcBtn">Старт</button>
+        </div>
+
+        <div class="container" id="box2" style="display: none;">
+            <div class="slots-box">
+                <div class="slot">
+                    <button id="up1">▲</button>
+                    <div class="slot-window">
+                        <div class="tape" id="tape1">
+                            <div>0</div><div>1</div><div>2</div>
+                            <div>3</div><div>4</div><div>5</div>
+                            <div>6</div><div>7</div><div>8</div>
+                            <div>9</div>
+                        </div>
+                    </div>
+                    <button id="down1">▼</button>
+                </div>
+
+                <div class="slot">
+                    <button id="up2">▲</button>
+                    <div class="slot-window">
+                        <div class="tape" id="tape2">
+                            <div>0</div><div>1</div><div>2</div>
+                            <div>3</div><div>4</div><div>5</div>
+                            <div>6</div><div>7</div><div>8</div>
+                            <div>9</div>   
+                        </div>
+                    </div>
+                    <button id="down2">▼</button>
+                </div>
+
+                <div class="slot">
+                    <button id="up3">▲</button>
+                    <div class="slot-window">
+                        <div class="tape" id="tape3">
+                            <div>0</div><div>1</div><div>2</div>
+                            <div>3</div><div>4</div><div>5</div>
+                            <div>6</div><div>7</div><div>8</div>
+                            <div>9</div>
+                        </div>
+                    </div>
+                    <button id="down3">▼</button>
+                </div>
+            </div>
+
+            <button id="checkBtn" class="funcBtn">Проверить</button>
+        </div>
+        <div class="container" id="box_timer" style="display: none;">
+            <div id="out" style="display: none;">01:30</div>
+        </div>
+        <div class="container" id="box3" style="display: none;">
+            <h1 id="res"></h1>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
